@@ -213,13 +213,10 @@ The proposed Study Abroad will simplify the application process and offer person
 - Provide comprehensive user documentation and training materials for booking, travel, and study functionalities.
 - Offer responsive customer support channels to address user inquiries and issues promptly.
 
-## Diagrams
+## Diagrams (Air Ticket Booking System)
 
 ### Use Case Diagram
 ![Use Case Diagram](https://github.com/allvee/skyticket.com/blob/main/use_case_diagram.png)
-
-### Class Diagram
-![Class Diagram](https://github.com/allvee/skyticket.com/blob/main/class_diagram.png)
 
 ### State Diagram
 ![State Diagram](https://github.com/allvee/skyticket.com/blob/main/state_diagram.png)
